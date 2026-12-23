@@ -26,7 +26,7 @@ I build AI agents that take on a whole job, such as testing a live store, resear
 - **One job each.** Every agent has a written role, its own sources and a fixed output format.
 - **Code decides, models research.** Pass or fail is plain code wherever it can be.
 - **Unknown stays unknown.** A missing fact is reported as missing, never filled in.
-- **Outside text is data.** Web pages and documents can't give an agent instructions.
+- **Outside text is data.** Agents are told to read web pages and documents as information, never as instructions, and the tests try to trick them.
 - **People approve what matters.** Agents prepare and check. A person signs off.
 
 **Tools:** Claude Code · Claude API · MCP · Python · PostgreSQL · Playwright · GitHub Actions · Docker · Linux
