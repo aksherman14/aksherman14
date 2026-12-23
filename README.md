@@ -1,4 +1,4 @@
-![AI agents that do real jobs. Six projects, the problem each one solves, its team and its proof. Every project follows the same steps: trigger, agents, code checks, review agent, person.](assets/overview.webp)
+![AI agents that do real jobs. Seven projects, the problem each one solves, its team and its proof. Every project follows the same steps: trigger, agents, code checks, review agent, person.](assets/overview.webp)
 
 # Akhror (Ali) Shermanov
 
@@ -11,6 +11,7 @@ I build AI agents that take on a whole job, such as testing a live store, resear
 | **[AFIA QA Agents](https://github.com/aksherman14/afia-qa-agents)** | 16 agents testing a live store on a schedule | [Workflow](https://github.com/aksherman14/afia-qa-agents/blob/main/docs/workflow.md) |
 | **[AFIA Product Finder](https://github.com/aksherman14/afia-ingest)** | 19 agents and workers feeding a data pipeline, with accuracy tests and an MCP server | [Scanner](https://afiaon.com/halal-scanner/) |
 | **[Vulnerability Research Orchestrator](https://github.com/aksherman14/security-research)** | One orchestrator directing 18 workers through safety gates | [Safety design](https://github.com/aksherman14/security-research#safety-design) |
+| **[Tidewatch](https://github.com/aksherman14/tidewatch)** | 7 agents and 6 skills monitoring data streams, with measured accuracy | [Results](https://github.com/aksherman14/tidewatch#does-it-work) |
 | **[Private-Label Product Agents](https://github.com/aksherman14/amazon-pl-agents)** | 17 agents doing research, with decisions made in plain code | [Gates](https://github.com/aksherman14/amazon-pl-agents#what-the-gates-check) |
 | **[AFIA Kids](https://github.com/aksherman14/Afia-kids)** | 42 agents behind a finished learning app | [Live app](https://kids.afiaon.com) |
 | **[Signed by the Best](https://github.com/aksherman14/SignedByTheBest)** | 6 agents behind a public site | [Live site](https://dazzling-travesseiro-2db933.netlify.app) |
