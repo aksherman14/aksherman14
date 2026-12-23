@@ -4,13 +4,13 @@
 
 I build AI agents that take on a whole job, such as testing a live store, researching products or running a security review, and I build the limits that make them safe to leave running. My background is Linux, cloud infrastructure and application support.
 
-**106 documented agents and workers in six public projects.** Each one has a single job and limits it can't cross.
+**119 documented agents and workers in six public projects.** Each one has a single job and limits it can't cross.
 
 ## Agent projects
 
 | Project | The team | What they do | Evidence |
 |---|---|---|---|
-| **[AFIA QA Agents](https://github.com/aksherman14/afia-qa-agents)** | 3 scheduled agents | Test a live marketplace every day and audit it every Saturday | 46 issues tracked and 17 fixed in the first month |
+| **[AFIA QA Agents](https://github.com/aksherman14/afia-qa-agents)** | 16 agents: 3 scheduled leads, 13 specialists | Test a live marketplace every day, and audit shopping, trust, speed and security every Saturday | 46 issues tracked and 17 fixed in the first month |
 | **[AFIA Product Finder](https://github.com/aksherman14/afia-ingest)** | 15 worker agents, 4 maintenance agents | Search for products around the clock, and collect their ingredients and recalls for the AFIA scanner. Claude reads a label only when rules find nothing. | Published accuracy tests, weak spots included |
 | **[Vulnerability Research Orchestrator](https://github.com/aksherman14/security-research)** | 1 orchestrator, 18 workers | Plan and run authorized security tests. Scope and safety gates can stop every request. | 1,180 automated tests |
 | **[Private-Label Product Agents](https://github.com/aksherman14/amazon-pl-agents)** | 17 agents: 13 run by Claude, 4 in code | Find products, read complaints and vet factories. Plain code makes the go or no-go decision. | An unverified number fails its gate |
